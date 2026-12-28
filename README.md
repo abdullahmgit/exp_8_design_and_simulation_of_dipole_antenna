@@ -92,23 +92,25 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-<img width="1600" height="853" alt="654690605-8721fe6b-e260-4abd-a979-0611c371f488" src="https://github.com/user-attachments/assets/123b87e3-ccf8-4643-84d6-9d7e830e3490" />
-<img width="1600" height="844" alt="654690455-73b9755a-d8ed-432a-ac8c-89bed092f4df" src="https://github.com/user-attachments/assets/3d1d524c-5ad3-4de2-8755-629be2f279b3" />
+<img width="1561" height="1080" alt="image" src="https://github.com/user-attachments/assets/0373065d-cc6b-43af-88d1-1fc63524ac14" />
+
 
 
 
 ### Graphs
 
 * S11 vs frequency
-<img width="1600" height="858" alt="654690764-940d2d45-9ab9-4e6f-82fb-d1caae76885d" src="https://github.com/user-attachments/assets/d4e4145b-d0aa-4cd1-9b15-f2305e5ce58a" />
+<img width="397" height="245" alt="image" src="https://github.com/user-attachments/assets/13fbe130-e442-443c-bb2e-ca08ddfe07e8" />
+
 
 
 * VSWR vs frequency
-<img width="1600" height="858" alt="654691128-c0ea32ae-add0-4925-8fb1-fede51a7cdbd" src="https://github.com/user-attachments/assets/5f942a2e-d6b6-448f-bfcc-9a6a3449fab7" />
+<img width="455" height="210" alt="image" src="https://github.com/user-attachments/assets/7ed75767-e9b2-475d-a018-a26afbb5dd99" />
+
 
 
 * 2-D E-plane and H-plane radiation patterns
-<img width="1623" height="666" alt="654692592-a5e1f18e-996a-47b7-bcef-11dd12605305" src="https://github.com/user-attachments/assets/04ee23d7-83b0-4eb4-be5c-a4e58936c3a8" />
+<img width="1418" height="1080" alt="image" src="https://github.com/user-attachments/assets/f858c5b6-1060-4da7-a9b2-78fd3e1b3aea" />
 
 ---
 
